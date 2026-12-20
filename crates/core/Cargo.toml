@@ -32,7 +32,7 @@ rawler = "0.8.0"
 # ONNX Runtime binaries, which breaks Intel macOS. rc.11 targets ORT API 23,
 # still shipped for Intel macOS. Do not widen this without a Mac to test on.
 ort = { version = "=2.0.0-rc.11", features = ["ndarray", "download-binaries"] }
-heic-rs = { version = "=0.1.4", default-features = false, features = ["std"], optional = true }
+heic-rs = { version = "=0.1.5", default-features = false, features = ["std"], optional = true }
 
 [dev-dependencies]
 approx.workspace = true
